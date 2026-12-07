@@ -1,1 +1,262 @@
-{"barbers":{"marcus":{"bio":"Fades, tapers and razor-sharp line-ups. Ten years behind the chair.","name":"Marcus \"The Blade\"","specialty":"Skin fades & line-ups"},"sam":{"bio":"Beard sculpting, hot-towel finishes and old-school straight-razor work.","name":"Sam","specialty":"Beard sculpting"},"sub":"Pick your barber. Every chair is a master chair — ratings are from demo reviews.","title":"Choose Your Barber","tony":{"bio":"Classic cuts, side parts and gentleman styles. The shop's original barber.","name":"Tony","specialty":"Classic cuts"},"years":"years experience"},"booking":{"bookAnother":"Book another appointment","cancel":"Cancel","confirm":"Confirm booking","confirmedBody":"Show this reference at the shop. This is a demo booking — no real appointment was made and no payment was taken.","confirmedTitle":"You're booked in!","dateError":"Please pick a date.","detailsTitle":"Your details","name":"Your name","nameError":"Please enter your name (at least 2 characters).","phone":"Phone number","phoneError":"Please enter a valid phone number (at least 7 digits).","refLabel":"Booking reference","selectBarber":"Please choose a barber first.","selectDate":"Please pick a date first.","selectService":"Please choose a service first.","selectTime":"Please pick a time slot.","stepBarber":"Barber","stepDate":"Date","stepDetails":"Details","stepService":"Service","stepTime":"Time","sub":"Four steps, one chair. Your booking is saved on this device.","timeBooked":"Booked","title":"Book Your Chair"},"common":{"bookNow":"Book now","close":"Close","demo":"Demo","language":"العربية","min":"min"},"footer":{"address":"12 High Street, Old Town","demo":"Demo site — all services, prices, barbers and bookings are for demonstration only. No real appointments are made.","hoursTitle":"Opening hours","phone":"+1 (555) 014-2830","rights":"The Gentleman's Cut. All rights reserved.","tagline":"Sharp cuts. Hot towels. No fuss."},"gallery":{"sub":"Styles from the chair — drawn in CSS and SVG, no photos. Tap a tile to see the style name.","tile1":"Classic Side Part","tile2":"Skin Fade","tile3":"Textured Crop","tile4":"Full Beard Sculpt","tile5":"Pompadour","tile6":"Buzz Cut","title":"From the Chair"},"hero":{"badge":"Walk-ins welcome · Est. 1998","ctaBook":"Book your chair","ctaServices":"See services & prices","note":"Demo booking — no real appointment is made.","sub":"Classic cuts, skin fades, hot-towel shaves and beard sculpting — done properly, in a proper barbershop.","titleA":"THIS WEBSITE","titleB":"GIVES HAIRCUTS"},"hours":{"fri":"Friday","mon":"Monday","sat":"Saturday","sub":"Closed on Sundays — the blades rest too.","sun":"Sunday","thu":"Thursday","title":"Opening Hours","tue":"Tuesday","wed":"Wednesday"},"myBookings":{"cancel":"Cancel booking","cancelled":"Booking cancelled.","empty":"No bookings yet. Book a chair above and it will appear here.","title":"My Bookings"},"nav":{"barbers":"Barbers","booking":"Book","gallery":"Gallery","hours":"Hours","services":"Services","top":"Top"},"services":{"beardTrim":{"desc":"Shape, tidy and oil — beard looking its best.","name":"Beard Trim"},"classicCut":{"desc":"Scissor cut, wash and style. The timeless gentleman cut.","name":"Classic Cut"},"cutBeard":{"desc":"Full cut plus beard sculpting, finished with hot towel.","name":"Cut + Beard"},"demoNote":"Demo prices — for display only.","hotTowel":{"desc":"Straight-razor shave with hot towel and balm.","name":"Hot Towel Shave"},"kidsCut":{"desc":"Patient, friendly cut for young gentlemen under 12.","name":"Kids Cut"},"selected":"Selected","skinFade":{"desc":"Razor-sharp fade, blended to perfection.","name":"Skin Fade"},"sub":"Pick a service — it feeds straight into your booking below.","title":"Services & Prices"}}
+{
+  "nav": {
+    "product": "The list",
+    "features": "The shop",
+    "how": "Booking",
+    "pricing": "Prices",
+    "faq": "FAQ",
+    "cta": "Book a chair",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "العربية"
+  },
+  "hero": {
+    "eyebrow": "Barbershop · Heliopolis",
+    "title": "Six chairs, walk-ins until nine",
+    "subtitle": "A cut, a beard or both, at one price whoever is in the chair. Six barbers, no upselling, and a queue you can see before you leave the house.",
+    "proof": "6 chairs · walk-ins until 21:00 · 40 min a cut",
+    "trust": "18,000 cuts since 2016",
+    "photoAlt": "A barber cutting hair in a shop with six chairs",
+    "caption": "Chair Nine, Heliopolis"
+  },
+  "panel": {
+    "label": "The list",
+    "note": "One price per service, whoever cuts. No add-ons pushed at the chair.",
+    "items": [
+      {
+        "name": "Cut",
+        "meta": "40 minutes, wash and finish included",
+        "value": "EGP 180"
+      },
+      {
+        "name": "Cut and beard",
+        "meta": "60 minutes, hot towel",
+        "value": "EGP 260"
+      },
+      {
+        "name": "Beard shape",
+        "meta": "25 minutes, razor line",
+        "value": "EGP 110"
+      },
+      {
+        "name": "Kids cut",
+        "meta": "Under 12, 30 minutes",
+        "value": "EGP 130"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "6",
+        "label": "chairs, all walk-in until 21:00"
+      },
+      {
+        "value": "18,000",
+        "label": "cuts since the shop opened in 2016"
+      },
+      {
+        "value": "40 min",
+        "label": "for a cut, wash and finish"
+      },
+      {
+        "value": "0",
+        "label": "add-ons pushed at the chair"
+      }
+    ],
+    "note": "The queue on the site is the queue at the shop, updated every five minutes."
+  },
+  "problem": {
+    "eyebrow": "Why Chair Nine",
+    "title": "You should not have to guess the wait",
+    "text": "You call, nobody answers, you walk in and sit for forty minutes, and the price at the chair is ten pounds more than the price on the wall.",
+    "items": [
+      {
+        "title": "The queue is live",
+        "text": "Six chairs, one number: how many are waiting right now. Updated every five minutes from the till."
+      },
+      {
+        "title": "One price list",
+        "text": "Every barber charges the same. The list on the wall, on the site and on the receipt is the same list."
+      },
+      {
+        "title": "A cut, not a package",
+        "text": "No scalp treatment, no wax, no membership. If you ask for one we will do it, but nobody will sell it to you."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "The shop",
+    "title": "How it runs",
+    "items": [
+      {
+        "title": "Walk-in first",
+        "text": "Five of the six chairs are walk-in all day. One is bookable, for the people who need a fixed time."
+      },
+      {
+        "title": "Same price, any barber",
+        "text": "Prices are per service, not per barber. Tips are optional and never expected."
+      },
+      {
+        "title": "Sanitised between cuts",
+        "text": "Clippers and razors cleaned at the chair between every customer, in front of you."
+      },
+      {
+        "title": "Late closing",
+        "text": "Open until 21:00 Sunday to Thursday, 18:00 on Friday, closed Saturday."
+      },
+      {
+        "title": "Kids and older customers",
+        "text": "A booster seat at two chairs, and a quieter corner for customers who prefer it."
+      },
+      {
+        "title": "Arabic and English",
+        "text": "Booking, receipts and the queue page in both languages."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "Booking",
+    "title": "Three ways in",
+    "items": [
+      {
+        "title": "Walk in",
+        "text": "Check the queue on this page, then come. If the number is above four, come in an hour."
+      },
+      {
+        "title": "Book one chair",
+        "text": "One chair takes bookings for a fixed time, up to seven days ahead. No deposit, no card."
+      },
+      {
+        "title": "Bring the kids on Friday",
+        "text": "Friday mornings are quieter, and the two booster seats are free."
+      }
+    ]
+  },
+  "social": {
+    "eyebrow": "Customers",
+    "title": "What people say",
+    "items": [
+      {
+        "quote": "The queue number on the site is real. I stopped coming in to find out there are seven people ahead of me.",
+        "name": "Mahmoud Aziz",
+        "role": "Customer since 2018",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "quote": "Same price with any barber, so I stopped waiting for one specific chair and started coming on time.",
+        "name": "Sherif Nabil",
+        "role": "Heliopolis",
+        "avatar": "avatar-2.jpg"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Prices",
+    "title": "On the wall, on the receipt",
+    "subtitle": "Same price for every barber, every day. Cash or card.",
+    "monthly": "Weekday",
+    "yearly": "Friday",
+    "yearlyNote": "Same price",
+    "note": "Prices in EGP. No card fee, no service charge.",
+    "popular": "Most customers get this",
+    "tiers": [
+      {
+        "name": "Cut",
+        "desc": "Wash and finish included",
+        "priceMonthly": "EGP 180",
+        "priceYearly": "EGP 180",
+        "period": "per cut",
+        "features": [
+          "40 minutes",
+          "Wash included",
+          "Any barber",
+          "No booking fee"
+        ],
+        "cta": "Book a chair"
+      },
+      {
+        "name": "Cut and beard",
+        "desc": "The full hour",
+        "priceMonthly": "EGP 260",
+        "priceYearly": "EGP 260",
+        "period": "per visit",
+        "features": [
+          "60 minutes",
+          "Hot towel",
+          "Razor line",
+          "Any barber"
+        ],
+        "cta": "Book a chair"
+      },
+      {
+        "name": "Kids",
+        "desc": "Under 12",
+        "priceMonthly": "EGP 130",
+        "priceYearly": "EGP 130",
+        "period": "per cut",
+        "features": [
+          "30 minutes",
+          "Booster seat",
+          "Quieter corner",
+          "Any barber"
+        ],
+        "cta": "See the queue"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Before you come",
+    "items": [
+      {
+        "q": "Do I need to book?",
+        "a": "No. Five chairs are walk-in all day. One chair takes bookings if you need a fixed time."
+      },
+      {
+        "q": "How accurate is the queue?",
+        "a": "It is read from the till every five minutes. If it says four waiting, expect about thirty minutes."
+      },
+      {
+        "q": "Do you take card?",
+        "a": "Yes, card and cash, same price. There is no card fee."
+      }
+    ]
+  },
+  "final": {
+    "title": "Check the queue, then come",
+    "text": "Six chairs until nine, walk-ins all day.",
+    "cta": "Book a chair",
+    "note": "No deposit · No booking fee",
+    "photoAlt": "A finished cut in the shop"
+  },
+  "form": {
+    "label": "Phone or email",
+    "placeholder": "you@example.com",
+    "button": "Book a chair",
+    "errorRequired": "Enter an email so we can confirm the chair.",
+    "errorEmail": "That address does not look right. Check it and try again.",
+    "success": "Thanks. We will confirm the chair by message.",
+    "privacyNote": "We use your email only for the booking."
+  },
+  "footer": {
+    "tagline": "Six chairs in Heliopolis, walk-ins until nine, one price for every barber.",
+    "product": "Shop",
+    "company": "About",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "rights": "All rights reserved.",
+    "privacyText": "This is a demo privacy notice. Chair Nine keeps your booking details and nothing else.",
+    "termsText": "This is a demo terms notice. Bookings are free and there is no cancellation fee."
+  },
+  "cookie": {
+    "text": "We use cookies to remember your language and your last chair.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "misc": {
+    "demo": "Sample list",
+    "backTop": "Back to top"
+  }
+}
